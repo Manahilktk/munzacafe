@@ -1,0 +1,132 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* Body & Theme */
+  body {
+    background: #f5f0e6;
+    color: #3e2f1c;
+    line-height: 1.6;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background: #5c3a21;
+    color: #fff;
+  }
+  
+  .navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+    transition: 0.3s;
+  }
+  
+  .navbar a:hover, .navbar .active {
+    color: #ffd700;
+  }
+  
+  /* Hero */
+  .hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(to right, #8b5e3c, #d2b48c);
+    color: #fff;
+    animation: fadeIn 1.5s ease-in-out;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+  }
+  
+  /* Cards */
+  .contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 2rem 1rem;
+    gap: 1.5rem;
+  }
+  
+  .card {
+    background: #fff8f0;
+    border: 2px solid #d2b48c;
+    border-radius: 15px;
+    padding: 1.5rem;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  
+  /* Subscription Form */
+  .subscribe {
+    text-align: center;
+    margin: 2rem 1rem;
+    padding: 2rem;
+    background: #5c3a21;
+    color: #fff;
+    border-radius: 15px;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  .subscribe form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .subscribe input {
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    border: none;
+    width: 250px;
+  }
+  
+  .subscribe button {
+    padding: 0.7rem 2rem;
+    border: none;
+    border-radius: 8px;
+    background: #ffd700;
+    color: #3e2f1c;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .subscribe button:hover {
+    background: #e6c200;
+  }
+  
+  /* Fade-in Animation */
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  
+  /* Responsive */
+  @media(max-width:768px){
+    .contact-info {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  

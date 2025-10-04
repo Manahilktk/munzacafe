@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Munza Bakery — Menu</title>
+
+  <!-- Fonts + Animate.css + WOW -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <script src="https://wowjs.uk/dist/wow.min.js"></script>
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+  <!-- NAVBAR (same style / links to home) -->
+  <header class="navbar wow fadeInDown">
+    <div class="logo">Munza<span>Bakery</span></div>
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="home.html#about">About</a>
+      <a href="home.html#contact">Contact</a>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="menu-hero wow fadeIn">
+    <div class="hero-inner">
+      <h1>Our Menu — Coffee, Cakes & Sweets</h1>
+      <p>Explore handcrafted flavors — each item made fresh daily.</p>
+      <div class="hero-actions">
+        <button id="allBtn" class="filter-btn active">All</button>
+        <button id="coffeeBtn" class="filter-btn">Coffee</button>
+        <button id="cakesBtn" class="filter-btn">Cakes</button>
+        <button id="sweetsBtn" class="filter-btn">Sweets</button>
+        <a class="back-home" href="home.html">← Back to Home</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU GRID -->
+  <main class="menu-wrap">
+    <section class="menu-grid">
+      <!-- Coffee items -->
+      <article class="card wow zoomIn" data-cat="coffee">
+        <div class="card-img"><img src="latte.jpg" alt="Caramel Latte"></div>
+        <div class="card-body">
+          <h3>Caramel Latte</h3>
+          <p class="desc">Smooth espresso + caramel syrup</p>
+          <div class="price">PKR 320</div>
+        </div>
+      </article>
+
+      <article class="card wow zoomIn" data-cat="coffee">
+        <div class="card-img"><img src="cappachino.jpeg" alt="Vanilla Cappuccino"></div>
+        <div class="card-body">
+          <h3>Vanilla Cappuccino</h3>
+          <p class="desc">Frothy milk & vanilla touch</p>
+          <div class="price">PKR 300</div>
+        </div>
+      </article>
+
+      <!-- Cakes items -->
+      <article class="card wow zoomIn" data-cat="cakes">
+        <div class="corner-deco"></div>
+        <div class="card-img"><img src="cake.jpg" alt="Chocolate Cake"></div>
+        <div class="card-body">
+          <h3>Chocolate Heaven</h3>
+          <p class="desc">Moist chocolate layers & ganache</p>
+          <div class="price">PKR 1,200</div>
+        </div>
+      </article>
+
+      <article class="card wow zoomIn" data-cat="cakes">
+        <div class="corner-deco"></div>
+        <div class="card-img"><img src="red velvet.jpeg" alt="Red Velvet"></div>
+        <div class="card-body">
+          <h3>Red Velvet</h3>
+          <p class="desc">Classic red velvet with cream cheese</p>
+          <div class="price">PKR 1,100</div>
+        </div>
+      </article>
+
+      <!-- Sweets items -->
+      <article class="card wow zoomIn" data-cat="sweets">
+        <div class="card-img"><img src="Cookie-Butter-Cookies.jpeg" alt="Butter Cookies"></div>
+        <div class="card-body">
+          <h3>Butter Cookies</h3>
+          <p class="desc">Crispy, golden, melt-in-mouth</p>
+          <div class="price">PKR 180</div>
+        </div>
+      </article>
+
+      <article class="card wow zoomIn" data-cat="sweets">
+        <div class="card-img"><img src="mixed-berry-tarts.jpeg" alt="Berry Tart"></div>
+        <div class="card-body">
+          <h3>Berry Tart</h3>
+          <p class="desc">Fresh berries & creamy custard</p>
+          <div class="price">PKR 420</div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="menu-footer wow fadeInUp">
+    <div class="left">
+      <p>© 2025 Munza Bakery</p>
+      <p>123 Sweet Lane • Call: +92 300 1234567</p>
+    </div>
+    <div class="right">
+      <a href="#" class="social">Instagram</a>
+      <a href="#" class="social">Facebook</a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="menu.js"></script>
+  <script> new WOW().init(); </script>
+</body>
+</html>

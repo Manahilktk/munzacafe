@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Munza Cafe - Contact</title>
+  <link rel="stylesheet" href="contact.css">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("YOUR_EMAILJS_USERID"); // EmailJS User ID yahan dalna
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="home.html" class="logo">Munza Cafe</a>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Get in Touch with Munza Cafe ☕</h1>
+    <p>We’d love to hear from you!</p>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="contact-info">
+    <div class="card">
+      <h2>📍 Address</h2>
+      <p>Club Road, Cafe</p>
+    </div>
+    <div class="card">
+      <h2>✉️ Email</h2>
+      <p>manahilirsad221@gmail.com</p>
+    </div>
+    <div class="card">
+      <h2>⏰ Timing</h2>
+      <p>10 AM - 7 PM</p>
+    </div>
+  </section>
+
+  <!-- Subscription Form -->
+  <section class="subscribe">
+    <h2>Stay Updated!</h2>
+    <form id="subscribeForm">
+      <input type="text" name="user_name" placeholder="Your Name" required>
+      <input type="email" name="user_email" placeholder="Your Email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <script src="contact.js"></script>
+</body>
+</html>
